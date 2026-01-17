@@ -1,0 +1,33 @@
+# Data files (too large for git)
+data/cleaned/*.csv
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.env
+
+# Backend cache
+backend/.cache/
+
+# Node
+node_modules/
+.next/
+out/
+*.log
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (excluded from git)
+docs/
